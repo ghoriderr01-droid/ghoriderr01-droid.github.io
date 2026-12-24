@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ghoriderr01_droid.twa",
+        "sha256_cert_fingerprints": ["BD:92:7B:96:7C:D5:E0:C2:40:36:BF:8B:DB:AB:99:75:F2:26:55:F9:FA:BD:9E:CF:83:70:2D:67:04:20:C4:49"]
+      }
+    }]
